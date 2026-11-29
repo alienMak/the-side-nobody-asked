@@ -1,41 +1,27 @@
-# Episode [number]: [title]
+# EP[number]: [Title]
 
-Status: draft / released / corrected
-Public video URL:
-Release date:
-Review date:
+Released on [date].
 
-## Central question
-What is being investigated? What would challenge the proposed interpretation?
+[Watch the episode](video-url)
 
-## Search and selection
-Search dates, sources, terms, inclusion rationale and gaps.
+## The question
 
-## Evidence ledger
-| Claim ID | Final narration or timestamp | Source | Evidence type | Finding and limits | Verification status |
-| --- | --- | --- | --- | --- | --- |
-| C01 | | | | | Pending |
+What started this thought trail?
 
-Status: supported / qualified / unsupported / pending. Record inspection scope (abstract or full text).
+## The research behind the question
 
-## Competing explanations and limitations
-What alternative interpretations or conflicting evidence exist? What cannot be concluded?
+Explain the ideas and studies that helped shape the episode, including any important context or limitations.
 
-## Narrative and demonstration
-Explain evidence supporting the reversal, if any. Distinguish illustration from empirical research.
+## Where my thoughts go next
 
-## References
-Authors, year, title, venue, DOI or stable URL, access date and inspection scope.
+What other questions or connections came out of exploring this topic?
 
-## Disclosures
-Material AI assistance, synthetic media, conflicts and funding, if relevant.
+## Reading
 
-## Corrections
-Link to correction log and record episode-specific changes.
+List the papers, books and other sources behind the episode. Include further reading separately where useful.
 
-## Release checklist
-- [ ] Video publicly available.
-- [ ] Claims checked against final narration.
-- [ ] References verified; unsupported claims removed or qualified.
-- [ ] No private information, copyrighted source copies or unreleased material.
-- [ ] Creator approval for transcripts or creative assets.
+## Afterthought
+
+What question or idea should stay with us?
+
+**The story doesn't end when the video does.**
