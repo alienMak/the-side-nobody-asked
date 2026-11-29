@@ -1,11 +1,9 @@
-# Editorial principles
+# How I approach storytelling
 
-Each episode aims to offer a central question, a coherent narrative, an evidence-supported reversal where appropriate, and a lasting afterthought.
+I want each episode to feel like following a question somewhere unexpected. I enjoy a good twist, but I don't want to invent one just to make a story more interesting. The research should take us there.
 
-- Curiosity before certainty; evidence before narrative convenience.
-- No manufactured twists, invented studies or unsupported claims.
-- Distinguish findings from interpretation and identify illustrative scenes, reconstructions and synthetic media where relevant.
-- Treat sensitive subjects respectfully; do not present entertainment as diagnosis or professional advice.
-- Maintain independence from employers, universities and other research projects; no institutional endorsement is implied.
-- Disclose material AI assistance accurately; do not claim independent verification where it has not occurred.
-- Welcome evidence-based corrections and preserve substantive changes.
+Each episode has a question at its centre, a story that helps us explore it and an afterthought that stays with us after the video ends.
+
+I want to draw on things I enjoy, from films and games to comics and everyday experiences, whenever they help explain an idea. An analogy is a way into a subject, not proof of it. Where production tools or reconstructed scenes matter to understanding the story, I'll explain their role.
+
+This is my own project and my own exploration of the subjects. I welcome conversations, disagreements and recommendations for further reading.
