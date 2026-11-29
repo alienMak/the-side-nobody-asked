@@ -1,7 +1,9 @@
 # Copyright and reuse
 
-Original scripts, videos, artwork and editorial materials remain subject to applicable copyright and the rights of their respective owners. Public access does not itself grant a general licence to reproduce or redistribute contents.
+You're welcome to share links to my episodes and these notes.
 
-Third-party publications and assets retain their respective rights. References and links are provided for research transparency, not permission to reproduce source material. Statutory exceptions and applicable third-party licences remain unaffected.
+The original scripts, videos, artwork and other materials remain subject to copyright and the rights of their respective owners. Publishing them here does not grant a general licence to copy or redistribute them.
 
-No open-source or Creative Commons licence is granted by this notice. Any broader reuse licence should be selected explicitly by the rights holder.
+The papers and other third-party materials I link to belong to their respective rights holders and remain subject to their own licences. Applicable legal exceptions still apply.
+
+This repository does not grant an open-source or Creative Commons licence.
