@@ -1,43 +1,41 @@
-# Episode 001: You Remembered It. But Can You Prove It?
+# EP01: You Remembered It. But Can You Prove It?
 
-Status: released (creator-confirmed); evidence review preliminary
-Release date: 29 November 2026
-Review date: 29 November 2026
-Public video URL: pending exact link confirmation.
+Released on 29 November 2026.
 
-## Central question
+## The question
 
-How reliably does the feeling of remembering something tell us that it happened as we recall it? What happens when subsequent information changes our recollection?
+How much can we trust our own memory? More importantly, is being confident about a memory the same as being right about it?
 
-## Preliminary evidence ledger
+What interests me is that remembering something can feel a lot like replaying a recording, even though memory doesn't necessarily work that way.
 
-These are source-level checks, not a completed audit of the published narration. Bibliographic records and abstracts were identified on 29 November 2026. No systematic search or full-text appraisal is claimed.
+## The research behind the question
 
-| Claim/theme | Source | Interpretation and limits | Status |
-| --- | --- | --- | --- |
-| Recognition can include illusory memories | Cabeza et al. (2001), candidate Duke study | Laboratory recognition and neural activity do not establish a universal test of memory accuracy. Confirm exact study against final narration. | Pending episode mapping |
-| Later question wording can affect reports of an event | Loftus & Palmer (1974) | Controlled vehicle-film experiments; effects do not establish that every recollection is unreliable. | Preliminary abstract-level support |
-| Manipulated photographs can contribute to false childhood recollections | Wade et al. (2002) | Experimental findings under specific procedures; not a universal susceptibility estimate. | Preliminary abstract-level support |
-| Confidence and accuracy are distinct | Kim & Cabeza (2007), supplementary reading | High confidence can accompany both accurate and inaccurate recognition; confidence is not necessarily uninformative. | Preliminary abstract-level support |
+In 1974, Elizabeth Loftus and John Palmer explored how the wording of a question could influence people's recollections of a car accident. Participants had watched films of accidents, but the language used afterwards affected their reports. It made me think about how the questions we ask can become part of the story we remember.
 
-## References
+In 2002, Kimberley Wade and her colleagues used manipulated photographs in a study of childhood memories. Under the conditions of the study, some participants reported recollections of an event that had not happened. A photograph can feel like independent evidence, which makes this particularly interesting.
 
-- Cabeza, R., Rao, S. M., Wagner, A. D., Mayer, A. R., & Schacter, D. L. (2001). Can medial temporal lobe regions distinguish true from false? *PNAS*, 98(8), 4805–4810. https://doi.org/10.1073/pnas.081082698
-- Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13, 585–589. https://doi.org/10.1016/S0022-5371(74)80011-3
-- Wade, K. A., Garry, M., Read, J. D., & Lindsay, D. S. (2002). A picture is worth a thousand lies: Using false photographs to create false childhood memories. *Psychonomic Bulletin & Review*, 9, 597–603. https://doi.org/10.3758/BF03196318
-- Kim, H., & Cabeza, R. (2007). Trusting our memories: Dissociating the neural correlates of confidence in veridical versus illusory memories. *Journal of Neuroscience*, 27, 12190–12197. https://doi.org/10.1523/JNEUROSCI.3408-07.2007 (supplementary; not confirmed as cited in video).
+There is also research on the differences between true and false recognition, and on how confidence relates to memory accuracy. The papers by Cabeza and colleagues and by Kim and Cabeza below are useful further reading on those questions.
 
-## Interpretation and afterthought
+None of this means every memory is wrong or that confidence is meaningless. What I find interesting is the gap between our experience of remembering and what we can establish through other evidence.
 
-The episode invites viewers to distinguish recollection from corroboration. A useful follow-up question is what evidence would change our confidence in a remembered event. The demonstrations are illustrative, not participant experiments.
+## Where my thoughts go next
 
-## Connection to human cyber risk
+This also connects with my interest in cybersecurity. When people describe a security incident after it has happened, how much of their account comes from what they experienced, and how much might be shaped by what they learned afterwards? Would independent records and the way we ask questions help us reconstruct events more accurately?
 
-An open question is whether post-event information and confidence affect the accuracy of retrospective security incident accounts, and whether independent records improve reconstruction. This is a research hypothesis, not a finding about cybersecurity or VISHWAR.
+That's a question worth exploring in its own right.
 
-## Outstanding checks
+## Reading
 
-- Confirm exact public video URL and final narration, including the identity of the Duke study and source-monitoring references.
-- Map each consequential claim to its timestamp and original source; review full texts and conflicting evidence.
-- Confirm production disclosures with the creator. No transcript or creative assets reproduced here.
-- Record any necessary corrections in [the correction log](../corrections.md).
+- Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. *Journal of Verbal Learning and Verbal Behavior*, 13, 585–589. [Paper](https://doi.org/10.1016/S0022-5371(74)80011-3)
+- Wade, K. A., Garry, M., Read, J. D., & Lindsay, D. S. (2002). A picture is worth a thousand lies: Using false photographs to create false childhood memories. *Psychonomic Bulletin & Review*, 9, 597–603. [Paper](https://doi.org/10.3758/BF03196318)
+
+Further reading:
+
+- Cabeza, R., Rao, S. M., Wagner, A. D., Mayer, A. R., & Schacter, D. L. (2001). Can medial temporal lobe regions distinguish true from false? *PNAS*, 98(8), 4805–4810. [Paper](https://doi.org/10.1073/pnas.081082698)
+- Kim, H., & Cabeza, R. (2007). Trusting our memories: Dissociating the neural correlates of confidence in veridical versus illusory memories. *Journal of Neuroscience*, 27, 12190–12197. [Paper](https://doi.org/10.1523/JNEUROSCI.3408-07.2007)
+
+## Afterthought
+
+The next time you're absolutely certain you remember something, ask yourself what makes you certain. Is it the memory itself, or something you can actually use to corroborate it?
+
+**The story doesn't end when the video does.**
