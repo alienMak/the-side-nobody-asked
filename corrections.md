@@ -1,7 +1,7 @@
 # Corrections and clarifications
 
-No corrections recorded as of archive initialization (2026-11-24). This does not imply an independent audit.
+Learning about something doesn't stop when I finish making a video. If I come across new information or someone points out an error, I'll use this page to explain what changed and why.
 
-Report concerns through GitHub issues if enabled, identifying the episode, timestamp or claim, reason and credible source where available. Do not include private information.
+If you notice something worth revisiting, feel free to reach out or open a GitHub issue where available. An episode name, timestamp and source are helpful.
 
-Record substantiated issues with date, episode, original claim, corrected wording, evidence and action taken. Distinguish factual corrections from clarifications. Disclose significant errors in the relevant video description when feasible.
+No corrections recorded yet.
