@@ -2,29 +2,27 @@
 
 **The story doesn't end when the video does.**
 
-An independent science communication initiative by Mayukh Paul, exploring overlooked questions through evidence-based research and storytelling.
+I've been thinking about documenting my thought trail for a while. This is my way of doing that.
 
-The aim is to investigate questions that seem familiar but become more interesting when we challenge our assumptions. Episodes combine research, accessible narratives, and evidence-supported reversals where appropriate, leaving viewers with something to think about beyond the video.
+I'm interested in the questions we don't always stop to ask, especially when something we take for granted turns out to be more complicated than we thought. Each episode starts with a question, follows the research behind it and hopefully leaves you with another question of your own.
 
-## Explore the archive
+I'm keeping this repository as a companion to the videos. If something in an episode makes you curious, you can come here to explore the ideas and read further.
 
-- [Episode research archive](episodes/README.md) — supporting evidence and limitations for released episodes.
-- [Research standards](methodology/research-standards.md) — how sources and claims are evaluated.
-- [Editorial principles](methodology/editorial-principles.md) — how evidence informs storytelling.
-- [Corrections and clarifications](corrections.md) — transparent updates.
-- [Episode research record template](templates/episode-research-record.md) — documentation structure.
-- [Copyright and reuse](COPYRIGHT.md).
+## Explore
 
-Episode records are published only after the corresponding video is public.
+- [Episodes and reading notes](episodes/README.md)
+- [How I research an episode](methodology/research-standards.md)
+- [How I approach storytelling](methodology/editorial-principles.md)
+- [Corrections and clarifications](corrections.md)
+- [Episode notes template](templates/episode-research-record.md)
+- [Copyright and reuse](COPYRIGHT.md)
 
-## Relationship to my research
+I publish the notes once the corresponding episode is out.
 
-My [Human Cyber Risk Research repository](https://github.com/alienMak/human-cyber-risk-research) explores human-centered cybersecurity, decision-making under uncertainty, trust, credibility and behavioral measurement. Some episodes may explore related ideas from a broader interdisciplinary perspective.
+## Where this connects with my work
 
-This channel is a separate public engagement initiative, not a source of empirical validation for VISHWAR or a substitute for peer-reviewed research. Its demonstrations are illustrative, not participant studies. The channel is independent of my employers and academic institutions; no endorsement is implied.
+My [human cyber risk research](https://github.com/alienMak/human-cyber-risk-research) looks at how people make decisions under uncertainty, how we establish trust and how we measure behaviour. Some of those questions naturally find their way into these videos, but I also want the freedom to explore topics outside cybersecurity.
 
-## Evidence and transparency
+This is a personal project. The videos are a way to explore and communicate research, not experiments or academic publications.
 
-The archive distinguishes scientific findings, interpretation, uncertainty and illustrative storytelling. The records are editorial evidence reviews, not peer-reviewed publications or systematic reviews unless explicitly documented otherwise.
-
-Evidence-based corrections are welcome.
+Mayukh Paul
