@@ -1,14 +1,9 @@
-# Research standards
+# How I research an episode
 
-Each episode begins with a question, not a predetermined conclusion. Search for original studies and credible reviews, including evidence that challenges the proposed narrative. Record search terms, dates, inclusion decisions and unresolved gaps where practical. This is an editorial evidence review, not a systematic review unless a documented protocol justifies that label.
+I usually start with a question that I find interesting rather than an answer I'm trying to prove. I look for studies, explanations and alternative perspectives that help me understand it better.
 
-- Record authors, year, title, venue, DOI or stable URL, and inspection scope (abstract or full text).
-- Check design, sample, comparison, outcomes, limitations and conflicting evidence.
-- Distinguish observation, association, experimental evidence, interpretation and speculation.
-- Map consequential claims to sources; check numbers and quotations against originals. Revise or remove unsupported claims.
-- Avoid generalising laboratory findings without evidence or implying causation from association.
-- Verify references against final narration before release; AI assistance does not replace source checking.
-- Label demonstrations as illustrations, not audience experiments or validated measures. Do not infer individual mental states or collect identifiable viewer data as research.
+I personally review each episode before releasing it. I try to stay close to what the research actually says, including the circumstances in which a finding applies and the things it cannot tell us. If two studies disagree, that can be just as interesting as when they agree.
 
-## Publication gate
-Confirm the corresponding video is public before releasing the episode record. Archive claims, references, limitations and any creator-approved transcript. Preserve uncertainties and document corrections. Do not upload copyrighted papers, private scripts or personal data.
+I keep links to the papers and further reading in the episode notes so anyone interested can explore the subject for themselves. I distinguish the research from my own interpretation, and the examples in the videos are illustrations rather than experiments.
+
+If I get something wrong or learn something that changes my understanding, I'll document that in [corrections and clarifications](../corrections.md).
