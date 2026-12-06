@@ -17,7 +17,7 @@ I'm keeping this repository as a companion to the videos. If something in an epi
 - [Episode notes template](templates/episode-research-record.md)
 - [Copyright and reuse](COPYRIGHT.md)
 
-I publish the notes once the corresponding episode is out.
+I usually publish the notes once the corresponding episode is out. Occasionally, I make the reading notes available shortly before a scheduled release.
 
 ## Where this connects with my work
 
