@@ -1,6 +1,8 @@
 # EP02: You Made a Choice. But Was It Really Yours?
 
-Scheduled for release on 7 December 2026.
+Released on 6 December 2026.
+
+[Watch the episode](https://youtu.be/RRzWHMvASFc)
 
 ## The question
 
